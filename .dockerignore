@@ -1,0 +1,5 @@
+**
+!pilot_docker/
+!pilot_docker/**
+!hidden_tests/
+!hidden_tests/**
